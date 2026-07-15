@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "699383687732",
+    "project_id": "fir-flutter-codelabs-43de9",
+    "storage_bucket": "fir-flutter-codelabs-43de9.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:699383687732:android:b2d4c30335fc46bb4bb861",
+        "android_client_info": {
+          "package_name": "com.example.gtk_flutter"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCnsLd3lq4pdwbEwOFa55GlBRMB7K6ZXcU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:699383687732:android:2585c6f9670552724bb861",
+        "android_client_info": {
+          "package_name": "com.nasikerabukachi.nasi_kerabu_kachi_pos"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCnsLd3lq4pdwbEwOFa55GlBRMB7K6ZXcU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
